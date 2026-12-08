@@ -1,0 +1,1 @@
+# gta3_widescreen_fix.ini
